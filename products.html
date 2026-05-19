@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+
+        <div class="container header-container">
+
+            <h1 class="logo">Product Management System</h1>
+
+            <nav>
+                <ul class="nav-links">
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="products.html" class="active">
+                            Products
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+        </div>
+
+    </header>
+
+  
+    <main class="container">
+        <section class="products-section">
+            <h2>All Products</h2>
+
+          <p class="subtitle">
+                Products fetched dynamically from our API
+            </p>
+            <!-- TABLE -->
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Price</th>
+                            <th>Company</th>
+                            <th>Featured</th>
+                            <th>Created At</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="productTableBody">
+
+                        <!-- Products inserted dynamically -->
+
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+
+            <p>
+                Product CRUD Website using HTML, CSS, JavaScript & REST API
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/api.js"></script>
+
+    <script src="js/products.js"></script>
+
+</body>
+</html>
